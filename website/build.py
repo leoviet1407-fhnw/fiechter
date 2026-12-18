@@ -889,6 +889,19 @@ with open(os.path.join(ROOT, ".htaccess"), "w") as f:
     for old, new in REDIRECTS.items():
         f.write(f"Redirect 301 {old} {SITE}{new}\n")
 
+# Vercel ignores .htaccess: write the same redirects to vercel.json at the repo root,
+# which also tells Vercel to serve this folder as a static site.
+with open(os.path.join(ROOT, "..", "vercel.json"), "w") as f:
+    json.dump({
+        "$schema": "https://openapi.vercel.sh/vercel.json",
+        "framework": None,
+        "buildCommand": "",
+        "installCommand": "",
+        "outputDirectory": "website",
+        "trailingSlash": True,
+        "redirects": [{"source": old.rstrip("/") + "{/}?", "destination": new, "permanent": True} for old, new in REDIRECTS.items()],
+    }, f, indent=2, ensure_ascii=False)
+
 # ---------------------------------------------------------------- robots, sitemap, favicon
 with open(os.path.join(ROOT, "robots.txt"), "w") as f:
     f.write(f"User-agent: *\nAllow: /\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\n\nSitemap: {SITE}/sitemap.xml\n")

@@ -1,0 +1,65 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "",
+  "installCommand": "",
+  "outputDirectory": "website",
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/uhren-longines{/}?",
+      "destination": "/uhren/longines/",
+      "permanent": true
+    },
+    {
+      "source": "/uhren-rado{/}?",
+      "destination": "/uhren/rado/",
+      "permanent": true
+    },
+    {
+      "source": "/tissot{/}?",
+      "destination": "/uhren/tissot/",
+      "permanent": true
+    },
+    {
+      "source": "/certina{/}?",
+      "destination": "/uhren/certina/",
+      "permanent": true
+    },
+    {
+      "source": "/qlocktwo{/}?",
+      "destination": "/uhren/qlocktwo/",
+      "permanent": true
+    },
+    {
+      "source": "/verlobungsringe{/}?",
+      "destination": "/schmuck/verlobungsringe/",
+      "permanent": true
+    },
+    {
+      "source": "/trauringe{/}?",
+      "destination": "/schmuck/trauringe/",
+      "permanent": true
+    },
+    {
+      "source": "/dienstleistungen{/}?",
+      "destination": "/service/",
+      "permanent": true
+    },
+    {
+      "source": "/geschichte{/}?",
+      "destination": "/ueber-uns/",
+      "permanent": true
+    },
+    {
+      "source": "/datenschutzerklarung{/}?",
+      "destination": "/datenschutz/",
+      "permanent": true
+    },
+    {
+      "source": "/qlocktwo-umbra{/}?",
+      "destination": "/uhren/qlocktwo/",
+      "permanent": true
+    }
+  ]
+}
