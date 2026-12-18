@@ -1,0 +1,12 @@
+# 301 redirects: old fiechter.ch URLs -> new structure
+Redirect 301 /uhren-longines/ https://fiechter.ch/uhren/longines/
+Redirect 301 /uhren-rado/ https://fiechter.ch/uhren/rado/
+Redirect 301 /tissot/ https://fiechter.ch/uhren/tissot/
+Redirect 301 /certina/ https://fiechter.ch/uhren/certina/
+Redirect 301 /qlocktwo/ https://fiechter.ch/uhren/qlocktwo/
+Redirect 301 /verlobungsringe/ https://fiechter.ch/schmuck/verlobungsringe/
+Redirect 301 /trauringe/ https://fiechter.ch/schmuck/trauringe/
+Redirect 301 /dienstleistungen/ https://fiechter.ch/service/
+Redirect 301 /geschichte/ https://fiechter.ch/ueber-uns/
+Redirect 301 /datenschutzerklarung/ https://fiechter.ch/datenschutz/
+Redirect 301 /qlocktwo-umbra/ https://fiechter.ch/uhren/qlocktwo/

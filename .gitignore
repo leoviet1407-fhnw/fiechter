@@ -1,0 +1,8 @@
+.DS_Store
+.claude/
+# saved copies of the old pages (reference only)
+Fiechter.html
+Fiechter_files/
+rado.html
+rado_files/
+__pycache__/
